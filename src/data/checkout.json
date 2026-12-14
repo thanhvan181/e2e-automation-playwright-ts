@@ -1,0 +1,46 @@
+{
+  "taxRate": 0.08,
+  "validCustomer": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "postalCode": "700000"
+  },
+  "invalidCustomers": [
+    {
+      "id": "TC-CHECKOUT-003",
+      "description": "missing first name",
+      "firstName": "",
+      "lastName": "Doe",
+      "postalCode": "700000",
+      "expectedError": "Error: First Name is required"
+    },
+    {
+      "id": "TC-CHECKOUT-004",
+      "description": "missing last name",
+      "firstName": "John",
+      "lastName": "",
+      "postalCode": "700000",
+      "expectedError": "Error: Last Name is required"
+    },
+    {
+      "id": "TC-CHECKOUT-005",
+      "description": "missing postal code",
+      "firstName": "John",
+      "lastName": "Doe",
+      "postalCode": "",
+      "expectedError": "Error: Postal Code is required"
+    },
+    {
+      "id": "TC-CHECKOUT-006",
+      "description": "all fields empty",
+      "firstName": "",
+      "lastName": "",
+      "postalCode": "",
+      "expectedError": "Error: First Name is required"
+    }
+  ],
+  "messages": {
+    "orderCompleteHeader": "Thank you for your order!",
+    "orderCompleteText": "Your order has been dispatched, and will arrive just as fast as the pony can get there!"
+  }
+}

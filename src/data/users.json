@@ -1,0 +1,85 @@
+{
+  "standardUser": {
+    "id": "TC-LOGIN-001",
+    "description": "standard user",
+    "username": "{{SAUCE_USERNAME}}",
+    "password": "{{SAUCE_PASSWORD}}"
+  },
+  "acceptedUsers": [
+    {
+      "id": "TC-LOGIN-002",
+      "description": "problem user",
+      "username": "problem_user",
+      "password": "{{SAUCE_PASSWORD}}"
+    },
+    {
+      "id": "TC-LOGIN-003",
+      "description": "performance glitch user",
+      "username": "performance_glitch_user",
+      "password": "{{SAUCE_PASSWORD}}"
+    },
+    {
+      "id": "TC-LOGIN-004",
+      "description": "error user",
+      "username": "error_user",
+      "password": "{{SAUCE_PASSWORD}}"
+    },
+    {
+      "id": "TC-LOGIN-005",
+      "description": "visual user",
+      "username": "visual_user",
+      "password": "{{SAUCE_PASSWORD}}"
+    }
+  ],
+  "lockedOutUser": {
+    "id": "TC-LOGIN-006",
+    "description": "locked out user",
+    "username": "locked_out_user",
+    "password": "{{SAUCE_PASSWORD}}",
+    "expectedError": "Epic sadface: Sorry, this user has been locked out."
+  },
+  "invalidCredentials": [
+    {
+      "id": "TC-LOGIN-007",
+      "description": "valid username with wrong password",
+      "username": "{{SAUCE_USERNAME}}",
+      "password": "wrong_password",
+      "expectedError": "Epic sadface: Username and password do not match any user in this service"
+    },
+    {
+      "id": "TC-LOGIN-008",
+      "description": "non-existent username",
+      "username": "unknown_user",
+      "password": "{{SAUCE_PASSWORD}}",
+      "expectedError": "Epic sadface: Username and password do not match any user in this service"
+    },
+    {
+      "id": "TC-LOGIN-009",
+      "description": "username with wrong letter case",
+      "username": "STANDARD_USER",
+      "password": "{{SAUCE_PASSWORD}}",
+      "expectedError": "Epic sadface: Username and password do not match any user in this service"
+    },
+    {
+      "id": "TC-LOGIN-010",
+      "description": "empty username",
+      "username": "",
+      "password": "{{SAUCE_PASSWORD}}",
+      "expectedError": "Epic sadface: Username is required"
+    },
+    {
+      "id": "TC-LOGIN-011",
+      "description": "empty password",
+      "username": "{{SAUCE_USERNAME}}",
+      "password": "",
+      "expectedError": "Epic sadface: Password is required"
+    },
+    {
+      "id": "TC-LOGIN-012",
+      "description": "empty username and password",
+      "username": "",
+      "password": "",
+      "expectedError": "Epic sadface: Username is required"
+    }
+  ]
+}
