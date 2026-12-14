@@ -1,5 +1,5 @@
 {
-  "name": "saucedemo-playwright-automation",
+  "name": "e2e-automation-playwright-ts",
   "version": "1.0.0",
   "description": "Production-style UI test automation framework for SauceDemo built with Playwright + TypeScript (POM, custom fixtures, data-driven tests, CI/CD).",
   "private": true,

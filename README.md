@@ -1,6 +1,6 @@
 # SauceDemo E2E Automation Framework
 
-[![Playwright Tests](https://github.com/thanhvan181/e2e-automation-playwright-ts/saucedemo-playwright-automation/actions/workflows/playwright.yml/badge.svg)](https://github.com/thanhvan181/e2e-automation-playwright-ts/saucedemo-playwright-automation/actions/workflows/playwright.yml)
+[![Playwright Tests](https://github.com/thanhvan181/e2e-automation-playwright-ts/actions/workflows/playwright.yml/badge.svg)](https://github.com/thanhvan181/e2e-automation-playwright-ts/actions/workflows/playwright.yml)
 ![Playwright](https://img.shields.io/badge/Playwright-1.60-2EAD33?logo=playwright&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-20-339933?logo=node.js&logoColor=white)
@@ -269,8 +269,8 @@ Locators follow Playwright's recommended priority. They target what the user see
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/thanhvan181/e2e-automation-playwright-ts/saucedemo-playwright-automation.git
-cd saucedemo-playwright-automation
+git clone https://github.com/thanhvan181/e2e-automation-playwright-ts.git
+cd e2e-automation-playwright-ts
 
 # 2. Install dependencies (exact versions from package-lock.json)
 npm ci
